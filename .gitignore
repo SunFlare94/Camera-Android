@@ -28,3 +28,7 @@ generate_key.ps1
 UPI*.png
 *qrcode*.png
 *PayPal*.png
+
+# Kotlin/Gradle caches and local release metadata
+.kotlin/
+app/release/
