@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing material - never publish
+*.jks
+*.keystore
+
+# Build outputs
+*.apk
+*.aab
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Payment artifacts - excluded from the public repo
+QrCode.png
+generate_key.ps1
+UPI*.png
+*qrcode*.png
+*PayPal*.png
